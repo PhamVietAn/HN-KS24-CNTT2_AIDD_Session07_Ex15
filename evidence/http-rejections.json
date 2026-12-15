@@ -1,0 +1,122 @@
+{
+  "requests": [
+    {
+      "name": "reschedule during maintenance",
+      "url": "/api/bookings/1/reschedule",
+      "method": "PATCH",
+      "body": {
+        "startTime": "11:00",
+        "endTime": "12:00"
+      },
+      "status": 409,
+      "result": {
+        "error": "Phòng bảo trì trong ngày này, không thể đổi giờ"
+      }
+    },
+    {
+      "name": "book first day",
+      "url": "/api/bookings",
+      "method": "POST",
+      "body": {
+        "roomId": 1,
+        "owner": "Nam",
+        "title": "HTTP kiểm ngày đầu",
+        "date": "2026-12-14",
+        "startTime": "11:00",
+        "endTime": "12:00"
+      },
+      "status": 409,
+      "result": {
+        "error": "Phòng bảo trì trong ngày này, không thể đặt mới"
+      }
+    },
+    {
+      "name": "book last day",
+      "url": "/api/bookings",
+      "method": "POST",
+      "body": {
+        "roomId": 1,
+        "owner": "Nam",
+        "title": "HTTP kiểm ngày cuối",
+        "date": "2026-12-16",
+        "startTime": "11:00",
+        "endTime": "12:00"
+      },
+      "status": 409,
+      "result": {
+        "error": "Phòng bảo trì trong ngày này, không thể đặt mới"
+      }
+    }
+  ],
+  "before": [
+    {
+      "id": 1,
+      "room_id": 1,
+      "owner": "Nam",
+      "title": "Họp nhóm tuần",
+      "date": "2026-12-14",
+      "start_time": "09:00",
+      "end_time": "10:00",
+      "cancelled_at": "2026-12-15T02:13:12.025Z",
+      "maintenance_id": 1
+    },
+    {
+      "id": 2,
+      "room_id": 3,
+      "owner": "Nam",
+      "title": "Demo cho khách",
+      "date": "2026-12-15",
+      "start_time": "14:00",
+      "end_time": "15:30",
+      "cancelled_at": null,
+      "maintenance_id": null
+    },
+    {
+      "id": 3,
+      "room_id": 2,
+      "owner": "Hà",
+      "title": "Phỏng vấn",
+      "date": "2026-12-14",
+      "start_time": "13:30",
+      "end_time": "14:30",
+      "cancelled_at": null,
+      "maintenance_id": null
+    }
+  ],
+  "after": [
+    {
+      "id": 1,
+      "room_id": 1,
+      "owner": "Nam",
+      "title": "Họp nhóm tuần",
+      "date": "2026-12-14",
+      "start_time": "09:00",
+      "end_time": "10:00",
+      "cancelled_at": "2026-12-15T02:13:12.025Z",
+      "maintenance_id": 1
+    },
+    {
+      "id": 2,
+      "room_id": 3,
+      "owner": "Nam",
+      "title": "Demo cho khách",
+      "date": "2026-12-15",
+      "start_time": "14:00",
+      "end_time": "15:30",
+      "cancelled_at": null,
+      "maintenance_id": null
+    },
+    {
+      "id": 3,
+      "room_id": 2,
+      "owner": "Hà",
+      "title": "Phỏng vấn",
+      "date": "2026-12-14",
+      "start_time": "13:30",
+      "end_time": "14:30",
+      "cancelled_at": null,
+      "maintenance_id": null
+    }
+  ],
+  "result": "PASS: rejected writes changed no rows"
+}

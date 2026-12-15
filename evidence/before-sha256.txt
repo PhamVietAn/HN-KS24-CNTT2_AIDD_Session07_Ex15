@@ -1,0 +1,6 @@
+
+Algorithm : SHA256
+Hash      : 84F95D3F1E14064E47B6990DBC892BCC1F80AFD9E19AF2D22CAAE8ABFDCB9C44
+Path      : D:\Rikkei\AI Driven\ss07\Bai 15\evidence\before.db
+
+

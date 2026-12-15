@@ -1,0 +1,9 @@
+app/node_modules/
+app/dist/
+app/server/*.db
+app/server/*.db-shm
+app/server/*.db-wal
+.env
+.env.*
+!.env.example
+*.zip

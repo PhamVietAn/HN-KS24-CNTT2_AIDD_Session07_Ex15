@@ -1,0 +1,26 @@
+
+> test
+> node --test
+
+✔ AC09: migration trên DB gốc giữ từng trường, mở lại không seed đè (27.7975ms)
+✔ AC09: tương thích schema cũ thiếu cả cancelled_at (58.8297ms)
+✔ AC01/11: ngày sai, khoảng ngược, thiếu lý do, phòng lạ không ghi gì (2.204ms)
+✔ AC03: preview chỉ đọc, đúng phạm vi và không lấy lịch đã hủy (0.6276ms)
+✔ AC04: hủy mềm gồm hai biên; giữ mọi trường gốc, bỏ lịch hủy cũ/phòng khác/ngày ngoài (0.6287ms)
+✔ AC02: giao ngày biên bị chặn; ngày kế tiếp/phòng khác được; đợt hủy không cản (0.7266ms)
+✔ AC04: lỗi UPDATE rollback cả đợt mới lẫn các lịch (0.6768ms)
+✔ AC08: hủy đợt chỉ cập nhật đợt, không phục hồi/đổi/xóa lịch; không hủy lặp (0.5639ms)
+✔ HTTP AC05/06: chặn đặt đầu/giữa/cuối và đổi giờ trực tiếp, không đổi DB (35.1167ms)
+✔ HTTP AC05/06: phòng khác/ngày ngoài cho phép; cả lịch active nhập ngoài cũng chặn đổi giờ (10.6905ms)
+✔ HTTP AC08: sau hủy đợt đặt lại được, lịch cũ vẫn hủy, lịch sử còn (5.3463ms)
+✔ HTTP AC01/02/11: JSON sai, null, ngày sai và hai đợt đồng thời (7.7217ms)
+✔ AC05: đợt một ngày chặn chính ngày đó (4.1441ms)
+✔ AC09: mở lại DB file giữ đợt và lịch hủy, không mất dòng gốc (39.1477ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 294.3038

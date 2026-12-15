@@ -1,0 +1,39 @@
+{
+  "result": "PASS",
+  "bookings": [
+    {
+      "id": 1,
+      "room_id": 1,
+      "owner": "Nam",
+      "title": "Họp nhóm tuần",
+      "date": "2026-12-14",
+      "start_time": "09:00",
+      "end_time": "10:00",
+      "cancelled_at": null,
+      "maintenance_id": null
+    },
+    {
+      "id": 2,
+      "room_id": 3,
+      "owner": "Nam",
+      "title": "Demo cho khách",
+      "date": "2026-12-15",
+      "start_time": "14:00",
+      "end_time": "15:30",
+      "cancelled_at": null,
+      "maintenance_id": null
+    },
+    {
+      "id": 3,
+      "room_id": 2,
+      "owner": "Hà",
+      "title": "Phỏng vấn",
+      "date": "2026-12-14",
+      "start_time": "13:30",
+      "end_time": "14:30",
+      "cancelled_at": null,
+      "maintenance_id": null
+    }
+  ],
+  "maintenance": []
+}

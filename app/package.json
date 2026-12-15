@@ -1,0 +1,21 @@
+{
+  "name": "meeting-room-booking",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "server": "node server/index.js",
+    "dev": "vite --port 5290 --strictPort --host 127.0.0.1",
+    "test": "node --test",
+    "verify:data": "node scripts/verify-data.js",
+    "build": "vite build",
+    "show:bookings": "node server/show-bookings.js"
+  },
+  "dependencies": {
+    "react": "19.1.1",
+    "react-dom": "19.1.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "5.0.2",
+    "vite": "7.3.8"
+  }
+}

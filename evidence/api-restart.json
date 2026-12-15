@@ -1,0 +1,53 @@
+{
+  "result": "PASS after API restart",
+  "maintenance": [
+    {
+      "id": 1,
+      "room_id": 1,
+      "start_date": "2026-12-14",
+      "end_date": "2026-12-16",
+      "reason": "Bảo trì điều hòa và kiểm tra điện",
+      "created_at": "2026-12-15T02:13:12.025Z",
+      "cancelled_at": "2026-12-15T02:14:28.021Z",
+      "roomName": "Phòng Sen",
+      "affectedCount": 1
+    }
+  ],
+  "active": [
+    {
+      "id": 4,
+      "roomId": 1,
+      "roomName": "Phòng Sen",
+      "owner": "Nam",
+      "title": "Đặt lại sau hủy bảo trì",
+      "date": "2026-12-14",
+      "startTime": "09:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": 2,
+      "roomId": 3,
+      "roomName": "Phòng Mai",
+      "owner": "Nam",
+      "title": "Demo cho khách",
+      "date": "2026-12-15",
+      "startTime": "14:00",
+      "endTime": "15:30"
+    }
+  ],
+  "affected": [
+    {
+      "id": 1,
+      "title": "Họp nhóm tuần",
+      "owner": "Nam",
+      "date": "2026-12-14",
+      "startTime": "09:00",
+      "endTime": "10:00",
+      "cancelledAt": "2026-12-15T02:13:12.025Z",
+      "roomName": "Phòng Sen",
+      "maintenanceId": 1,
+      "reason": "Bảo trì điều hòa và kiểm tra điện",
+      "maintenanceCancelledAt": "2026-12-15T02:14:28.021Z"
+    }
+  ]
+}

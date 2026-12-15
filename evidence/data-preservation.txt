@@ -1,0 +1,143 @@
+
+> verify:data
+> node scripts/verify-data.js
+
+{
+  "result": "PASS",
+  "originalCount": 3,
+  "originalRowsStillPresent": 3,
+  "totalRowsNow": 4,
+  "comparisons": [
+    {
+      "id": 1,
+      "exists": true,
+      "preservedFields": [
+        "id",
+        "room_id",
+        "owner",
+        "title",
+        "date",
+        "start_time",
+        "end_time"
+      ],
+      "originalFieldsUnchanged": true,
+      "cancelledBefore": null,
+      "cancelledAfter": "2026-12-15T02:13:12.025Z",
+      "maintenanceId": 1
+    },
+    {
+      "id": 2,
+      "exists": true,
+      "preservedFields": [
+        "id",
+        "room_id",
+        "owner",
+        "title",
+        "date",
+        "start_time",
+        "end_time"
+      ],
+      "originalFieldsUnchanged": true,
+      "cancelledBefore": null,
+      "cancelledAfter": null,
+      "maintenanceId": null
+    },
+    {
+      "id": 3,
+      "exists": true,
+      "preservedFields": [
+        "id",
+        "room_id",
+        "owner",
+        "title",
+        "date",
+        "start_time",
+        "end_time"
+      ],
+      "originalFieldsUnchanged": true,
+      "cancelledBefore": null,
+      "cancelledAfter": null,
+      "maintenanceId": null
+    }
+  ],
+  "integrity": {
+    "integrity_check": "ok"
+  },
+  "foreignKeys": [],
+  "after": {
+    "rooms": [
+      {
+        "id": 1,
+        "name": "Phòng Sen",
+        "capacity": 6
+      },
+      {
+        "id": 2,
+        "name": "Phòng Trúc",
+        "capacity": 10
+      },
+      {
+        "id": 3,
+        "name": "Phòng Mai",
+        "capacity": 20
+      }
+    ],
+    "bookings": [
+      {
+        "id": 1,
+        "room_id": 1,
+        "owner": "Nam",
+        "title": "Họp nhóm tuần",
+        "date": "2026-12-14",
+        "start_time": "09:00",
+        "end_time": "10:00",
+        "cancelled_at": "2026-12-15T02:13:12.025Z",
+        "maintenance_id": 1
+      },
+      {
+        "id": 2,
+        "room_id": 3,
+        "owner": "Nam",
+        "title": "Demo cho khách",
+        "date": "2026-12-15",
+        "start_time": "14:00",
+        "end_time": "15:30",
+        "cancelled_at": null,
+        "maintenance_id": null
+      },
+      {
+        "id": 3,
+        "room_id": 2,
+        "owner": "Hà",
+        "title": "Phỏng vấn",
+        "date": "2026-12-14",
+        "start_time": "13:30",
+        "end_time": "14:30",
+        "cancelled_at": null,
+        "maintenance_id": null
+      },
+      {
+        "id": 4,
+        "room_id": 1,
+        "owner": "Nam",
+        "title": "Đặt lại sau hủy bảo trì",
+        "date": "2026-12-14",
+        "start_time": "09:00",
+        "end_time": "10:00",
+        "cancelled_at": null,
+        "maintenance_id": null
+      }
+    ],
+    "maintenance": [
+      {
+        "id": 1,
+        "room_id": 1,
+        "start_date": "2026-12-14",
+        "end_date": "2026-12-16",
+        "reason": "Bảo trì điều hòa và kiểm tra điện",
+        "created_at": "2026-12-15T02:13:12.025Z",
+        "cancelled_at": "2026-12-15T02:14:28.021Z"
+      }
+    ]
+  }
+}
